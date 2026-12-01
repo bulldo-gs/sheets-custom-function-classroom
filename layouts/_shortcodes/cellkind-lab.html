@@ -1,0 +1,10 @@
+{{- $range := .Get "range" | default "A2:B3" -}}
+{{- $script := resources.Get "sheet-workshop/CellKind.gs" -}}
+{{- $license := resources.Get "sheet-workshop/LICENSE.txt" -}}
+<section class="cellkind-lab" aria-label="Sheets cell types exercise">
+  <p>Predict which cells Sheets will treat as text, numbers, blanks or booleans. Keep the same rows and columns when you write down your predictions.</p>
+  {{ .Page.RenderString (dict "display" "block") .Inner }}
+  <p>Copy the <a href="{{ $script.RelPermalink }}" download="CellKind.gs">CELLKIND function</a> into the bound Apps Script project for your practice sheet and save. In a clear area of the sheet, enter <code>=CELLKIND({{ $range }})</code>. Compare each result with your prediction.</p>
+  {{ with .Get "answer" }}<details><summary>Check your predictions</summary><p>{{ . }}</p></details>{{ end }}
+  <small><a href="{{ $license.RelPermalink }}">Source license</a></small>
+</section>

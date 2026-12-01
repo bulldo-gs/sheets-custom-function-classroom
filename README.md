@@ -51,3 +51,25 @@ If you already use Google’s [clasp CLI](https://github.com/google/clasp), link
 Run `clasp show-file-status` before pushing. Only `CellKind.gs` and `appsscript.json` belong in the script project. Use `clasp push` only when the linked project is your own empty classroom project and you are ready to replace its contents. Personal configuration and credentials stay out of Git.
 
 The classroom source and tests use the [MIT license](LICENSE). Maintained by [bulldo.gs](https://bulldo.gs/create-a-custom-function-with-autocomplete-in-google-sheets/).
+
+## Teach the lesson on your own Hugo site
+
+The Hugo module lets a course publisher use the same Sheets exercise on multiple pages. Each page supplies its own example, range and optional answer. Learners download the function and its MIT license from the publisher’s site.
+
+In a Hugo project using the current shortcode layout convention, initialize a module if the project does not have one. Then add the following to `hugo.toml`:
+
+```toml
+[[module.imports]]
+  path = "github.com/bulldo-gs/sheets-custom-function-classroom"
+  version = "v0.1.0"
+```
+
+Put this in a course page, with a blank line around the example:
+
+```markdown
+{{< cellkind-lab range="B2:C3" answer="Row 2: text, number. Row 3: blank, boolean." >}}
+Format B2 as plain text and enter 0017. Enter 0 in C2, clear B3 and enter the boolean FALSE in C3.
+{{< /cellkind-lab >}}
+```
+
+Build with `hugo`. The output uses your page titles, template and example. A second page can use another range, different instructions and its own answer. Omit `answer` to leave the check out of the page. To retain a buildable copy of the installed module with your course source, run `hugo mod vendor` before going offline. Keep the bundled MIT notice with the function when redistributing.

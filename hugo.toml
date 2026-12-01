@@ -1,0 +1,10 @@
+[module]
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "src/CellKind.gs"
+    target = "assets/sheet-workshop/CellKind.gs"
+  [[module.mounts]]
+    source = "LICENSE"
+    target = "assets/sheet-workshop/LICENSE.txt"
