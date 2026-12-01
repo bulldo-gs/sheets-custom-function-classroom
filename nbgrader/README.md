@@ -1,6 +1,6 @@
 # Grade a Sheets custom function in Jupyter
 
-A student can correctly distinguish the text ID `"0017"` from numeric zero and still flatten a spreadsheet range. This formative assignment gives two points for handling individual cells and three for returning a two-dimensional array with every label in its original position. It uses the same JavaScript function as the [Sheets classroom starter](../src/CellKind.gs).
+A student can correctly distinguish the text ID `"0017"` from numeric zero and still flatten a spreadsheet range. This formative assignment gives two points for handling individual cells and three for returning a two-dimensional array with every label in its original position. It uses the same JavaScript function as the [Sheets classroom starter](https://github.com/bulldo-gs/sheets-custom-function-classroom/blob/nbgrader-cell-types-v1/src/CellKind.gs).
 
 [Download the learner notebook](https://github.com/bulldo-gs/sheets-custom-function-classroom/releases/download/nbgrader-cell-types-v1/cell-types.ipynb) or [download the instructor course](https://github.com/bulldo-gs/sheets-custom-function-classroom/releases/download/nbgrader-cell-types-v1/cell-types-instructor.zip). The instructor version includes the original answer, additional checks and the MIT notice. This public exercise is designed for practice. Create your own private cases for an exam.
 
