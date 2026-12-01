@@ -2,6 +2,8 @@
 
 Give each learner their own Apps Script project for a question that comes up when importing a spreadsheet: is `0017` still text, and is `0` a number? The custom function in this starter labels each value while keeping the shape of the input.
 
+Before opening a coding environment, try [Which team gets the certificate?](https://bulldo.gs/demos/certificate-ids/?via=classroom-template). This ten-minute paper or spreadsheet warm-up asks learners to predict which team receives a certificate when IDs `007` and `7` collide. It includes an editable workbook and a teacher answer key.
+
 ## Start a class copy
 
 Choose **Use this template → Create a new repository**. Open the generated repository and clone your copy. With Node.js 20 or newer, run this from its root:
