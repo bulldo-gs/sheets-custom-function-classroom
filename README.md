@@ -12,6 +12,12 @@ node --test
 
 The tests exercise the actual Apps Script source with fictional values. They need no npm installation, network access, or Google account. Each learner can modify their copy independently.
 
+## Import one exercise into Codio
+
+If you are moving a spreadsheet lesson from GitHub Classroom, download the [Codio learner assignment](https://github.com/bulldo-gs/sheets-custom-function-classroom/releases/download/codio-cell-types-v1/codio-cell-types-learner.zip). The ZIP contains the lesson, an unfinished classifier and four visible practice checks. An instructor can edit all three files.
+
+In your Codio course, open **Edit Assignments**, choose a module, then **Add Assignment → Smart Import → Archive**. Select the learner ZIP, give it a name and click **Create**. In the resulting draft, preview the guide and run `node --test check.cjs` in a Node.js 20+ terminal. The unfinished copy should fail four checks. Publish after reviewing the draft. The supplied checks give learners terminal feedback; course gradebook setup is separate. [Codio’s Smart Import instructions](https://docs.codio.com/instructors/setupcourses/smart-import.html) · [Versioned assignment release](https://github.com/bulldo-gs/sheets-custom-function-classroom/releases/tag/codio-cell-types-v1)
+
 ## Send a test correction after learners have started
 
 [Rehearse a late assignment correction](assignment-update/README.md) in two local checkouts. Merge a one-line fix for the identifier `0017`, verify that the learner’s function and original commit survive, then see what happens when both sides edit the same expectation.
