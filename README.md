@@ -12,6 +12,10 @@ node --test
 
 The tests exercise the actual Apps Script source with fictional values. They need no npm installation, network access, or Google account. Each learner can modify their copy independently.
 
+## Give feedback on a learner’s function
+
+[Open the nbgrader assignment](nbgrader/README.md) to award separate marks for single-cell labels and for preserving the shape of a range. The learner notebook and the editable instructor course are available separately.
+
 ## Run it in Google Sheets
 
 1. Open a blank spreadsheet you control. Choose **Extensions → Apps Script**. Copy the contents of [CellKind.gs](src/CellKind.gs) into the script editor and save. Return to your sheet.
