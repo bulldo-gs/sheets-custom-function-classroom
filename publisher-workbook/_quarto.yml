@@ -1,0 +1,18 @@
+project:
+  type: default
+  output-dir: student
+  render:
+    - worksheet.qmd
+
+metadata-files:
+  - publisher.yml
+
+format:
+  typst:
+    papersize: a4
+    fontsize: 11pt
+    margin:
+      top: 16mm
+      bottom: 16mm
+      left: 20mm
+      right: 20mm

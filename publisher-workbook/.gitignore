@@ -1,0 +1,5 @@
+/.quarto/
+/student/
+/instructor/
+
+**/*.quarto_ipynb

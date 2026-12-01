@@ -1,0 +1,68 @@
+---
+title: "What arrived from Google Sheets?"
+---
+
+::: {.content-hidden when-profile="instructor"}
+**Student worksheet** · Name ________________________________________
+:::
+::: {.content-visible when-profile="instructor"}
+**Instructor answer key** · Check predictions before running the formula.
+:::
+
+A shop imports item IDs from two systems. One preserves leading zeroes. Before running the formula, predict what Apps Script receives when Google Sheets passes a value into the custom function `CELLKIND`.
+
+| Cell | What to type in Google Sheets |
+|:-----|:------------------------------|
+| A1   | `'0017` (the initial apostrophe keeps the identifier as text) |
+| B1   | `0` |
+| C1   | Leave it empty. |
+| A2   | `=FALSE()` |
+| B2   | `=DATE(2026,9,18)` |
+| C2   | `Ready` |
+
+**1.** Write the six labels you expect from `=CELLKIND(A1:C2)`, in the same two-row arrangement as the input.
+
+::: {.content-hidden when-profile="instructor"}
+| | A | B | C |
+|:----|:------|:------|:------|
+| 1 | __________ | __________ | __________ |
+| 2 | __________ | __________ | __________ |
+:::
+::: {.content-visible when-profile="instructor"}
+| | A | B | C |
+|:----|:------|:------|:------|
+| 1 | text | number | blank |
+| 2 | boolean | date | text |
+:::
+
+**2.** Replace the contents of A1 with the number `17`. What changes in the grid? What would `=CELLKIND(A1)` return now?
+
+::: {.content-hidden when-profile="instructor"}
+```{=typst}
+#v(0.65cm)
+#line(length: 100%, stroke: 0.4pt + gray)
+#v(0.65cm)
+#line(length: 100%, stroke: 0.4pt + gray)
+#v(0.65cm)
+#line(length: 100%, stroke: 0.4pt + gray)
+```
+:::
+::: {.content-visible when-profile="instructor"}
+Only the upper-left label changes from text to number. The single-cell formula also returns number. An identifier with significant leading zeroes should be stored as text.
+:::
+
+**3.** Suppose A1 contains the number `17` but is formatted to display `0017`. Could the function recover the four-digit identifier from this argument alone? Explain.
+
+::: {.content-hidden when-profile="instructor"}
+```{=typst}
+#v(0.65cm)
+#line(length: 100%, stroke: 0.4pt + gray)
+#v(0.65cm)
+#line(length: 100%, stroke: 0.4pt + gray)
+#v(0.65cm)
+#line(length: 100%, stroke: 0.4pt + gray)
+```
+:::
+::: {.content-visible when-profile="instructor"}
+The function receives the number 17. Display formatting and the cell address are absent from the argument. Reconstructing the four-digit identifier would require a separate formatting rule or the original text value.
+:::

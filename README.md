@@ -33,6 +33,10 @@ E4 shows `text`. Change A1 to the number `17` and the two corresponding labels c
 
 Google passes a referenced cell as a value and a rectangular range as rows of values. A blank and the result of `=""` both reach this function as an empty string. Dates and times can reach it as JavaScript Date objects. The function cannot see the cell’s address, displayed formatting, or a number’s original leading zeroes. [Google’s custom function guide](https://developers.google.com/apps-script/guides/sheets/functions#arguments)
 
+## Include a worksheet in your own course
+
+The [publisher release](https://github.com/bulldo-gs/sheets-custom-function-classroom/releases/tag/quarto-workbook-v1) includes a student handout with an empty answer grid and writing space, an instructor key, and a Quarto template for both. Change the course credit and the questions in [the publisher source](publisher-workbook/START-HERE.md). You can bundle the original material with a paid or free course under the included MIT license. The student ZIP contains only the handout and license.
+
 ## Optional clasp workflow
 
 If you already use Google’s [clasp CLI](https://github.com/google/clasp), link only a script project you control. After creating a blank Sheet and opening its bound Apps Script project, find the **Script ID** under **Project Settings**. In the root of your generated repository, create a local `.clasp.json` with these two fields:
