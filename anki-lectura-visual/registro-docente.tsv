@@ -1,0 +1,4 @@
+GUID	Clave	Pregunta	Respuesta	Archivo de imagen	Texto alternativo
+QFOQIK$-?m	coordenada	¿Qué celda está marcada?	C3. La columna C se cruza con la fila 3. El valor es 3.	coordenada-c3.png	La celda marcada contiene el número 3 en la fila Mar y la columna Talleres.
+Q([|iF+<Ku	suma	¿Cuántas aulas se registraron en estos tres días?	6 aulas. B2:B4 contiene 2, 0 y 4.	suma-aulas.png	La columna Aulas contiene 2 el lunes, 0 el martes y 4 el miércoles.
+s4rf1ZxM@w	vacio	¿Hay cero talleres el miércoles o falta el dato?	Falta el dato en C4. El cero de B3 sí es un registro.	dato-pendiente.png	La tabla muestra un 0 en B3 y una celda vacía en C4.

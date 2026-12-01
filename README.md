@@ -4,6 +4,10 @@ Give each learner their own Apps Script project for a question that comes up whe
 
 Before opening a coding environment, try [Which team gets the certificate?](https://bulldo.gs/demos/certificate-ids/?via=classroom-template). This ten-minute paper or spreadsheet warm-up asks learners to predict which team receives a certificate when IDs `007` and `7` collide. It includes an editable workbook and a teacher answer key.
 
+## Practice spreadsheet coordinates offline
+
+[Open the Spanish visual Anki lesson](anki-lectura-visual/README.md) to study three illustrated cards or rehearse updating one after a learner has reviewed it. The teacher register opens in Google Sheets.
+
 ## Start a class copy
 
 Choose **Use this template → Create a new repository**. Open the generated repository and clone your copy. With Node.js 20 or newer, run this from its root:
