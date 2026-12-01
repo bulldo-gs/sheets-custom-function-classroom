@@ -14,6 +14,10 @@ node --test
 
 The tests exercise the actual Apps Script source with fictional values. They need no npm installation, network access, or Google account. Each learner can modify their copy independently.
 
+## Rehearse a tagged submission in Classroom 50
+
+[Run a two-checkpoint Sheets exercise](classroom50-checkpoint/README.md). Inspect the learner’s first tagged commit and their later fix in a teacher checkout. The exercise runs locally without a hosted class or GitHub Actions.
+
 ## Import one exercise into Codio
 
 If you are moving a spreadsheet lesson from GitHub Classroom, download the [Codio learner assignment](https://github.com/bulldo-gs/sheets-custom-function-classroom/releases/download/codio-cell-types-v1/codio-cell-types-learner.zip). The ZIP contains the lesson, an unfinished classifier and four visible practice checks. An instructor can edit all three files.
