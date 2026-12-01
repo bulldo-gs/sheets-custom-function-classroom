@@ -29,7 +29,7 @@ The tests exercise the actual Apps Script source with fictional values. They nee
 | 1 | text | number | blank |
 | 2 | boolean | date | text |
 
-E4 shows `text`. Change A1 to the number `17` and the two corresponding labels change to `number`. For a class exercise, change the label `boolean` to `logical` in your generated copy and update both test expectations.
+E4 shows `text`. Change A1 to the number `17` and the two corresponding labels change to `number`. For a class exercise, change the label `boolean` to `logical` in your generated copy and update the expected labels in the tests.
 
 Google passes a referenced cell as a value and a rectangular range as rows of values. A blank and the result of `=""` both reach this function as an empty string. Dates and times can reach it as JavaScript Date objects. The function cannot see the cell’s address, displayed formatting, or a number’s original leading zeroes. [Google’s custom function guide](https://developers.google.com/apps-script/guides/sheets/functions#arguments)
 
