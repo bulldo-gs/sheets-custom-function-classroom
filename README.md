@@ -12,6 +12,10 @@ node --test
 
 The tests exercise the actual Apps Script source with fictional values. They need no npm installation, network access, or Google account. Each learner can modify their copy independently.
 
+## Send a test correction after learners have started
+
+[Rehearse a late assignment correction](assignment-update/README.md) in two local checkouts. Merge a one-line fix for the identifier `0017`, verify that the learner’s function and original commit survive, then see what happens when both sides edit the same expectation.
+
 ## Give feedback on a learner’s function
 
 [Open the nbgrader assignment](nbgrader/README.md) to award separate marks for single-cell labels and for preserving the shape of a range. The learner notebook and the editable instructor course are available separately.
