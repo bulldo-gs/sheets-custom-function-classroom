@@ -1,0 +1,4 @@
+Group	Amount		SUM	Subtotal 9	Subtotal 109
+Keep	12		=SUM(B2:B4)	=SUBTOTAL(9,B2:B4)	=SUBTOTAL(109,B2:B4)
+Hold	30
+Keep	8

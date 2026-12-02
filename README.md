@@ -18,6 +18,10 @@ node --test
 
 The tests exercise the actual Apps Script source with fictional values. They need no npm installation, network access, or Google account. Each learner can modify their copy independently.
 
+## Which amounts enter a visible total?
+
+[Predict three Google Sheets totals](visible-totals/) before and after hiding a row and filtering it out. Learners get a four-line fictional register and teachers get a separate key.
+
 ## Rehearse a tagged submission in Classroom 50
 
 [Run a two-checkpoint Sheets exercise](classroom50-checkpoint/README.md). Inspect the learner’s first tagged commit and their later fix in a teacher checkout. The exercise runs locally without a hosted class or GitHub Actions.
