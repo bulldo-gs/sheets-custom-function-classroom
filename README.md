@@ -4,6 +4,10 @@ Give each learner their own Apps Script project for a question that comes up whe
 
 Before opening a coding environment, try [Which team gets the certificate?](https://bulldo.gs/demos/certificate-ids/?via=classroom-template). This ten-minute paper or spreadsheet warm-up asks learners to predict which team receives a certificate when IDs `007` and `7` collide. It includes an editable workbook and a teacher answer key.
 
+## Recurso educativo abierto en español
+
+[¿Quién comprobará el próximo envío?](relevo-del-activador/README.md) Resuelve el relevo de un activador de Apps Script. El caso incluye un proyecto editable de eXeLearning, una ficha para docentes y el capítulo en EPUB.
+
 ## Practice spreadsheet coordinates offline
 
 [Open the Spanish visual Anki lesson](anki-lectura-visual/README.md) to study three illustrated cards or rehearse updating one after a learner has reviewed it. The teacher register opens in Google Sheets.
