@@ -8,6 +8,8 @@ Before opening a coding environment, try [Which team gets the certificate?](http
 
 [Open the Spanish visual Anki lesson](anki-lectura-visual/README.md) to study three illustrated cards or rehearse updating one after a learner has reviewed it. The teacher register opens in Google Sheets.
 
+[Choose which Spanish prompts also produce reverse Anki cards](anki-direccion-de-estudio/README.md). Import three spreadsheet rows and compare the questions learners see after a teacher clears one cell.
+
 ## Start a class copy
 
 Choose **Use this template → Create a new repository**. Open the generated repository and clone your copy. With Node.js 20 or newer, run this from its root:
